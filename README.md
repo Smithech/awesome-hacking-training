@@ -102,6 +102,7 @@
 - [Root Me](https://www.root-me.org/) - It offers challenges on various cybersecurity and CTF topics, and a community to contribute and discuss.
 - [Smash The Stack](https://www.smashthestack.org/main.html#wargames) - An ethical hacking environment that simulates real-world software vulnerabilities to test skills, and abilities in reverse engineering, web app pen-testing, software exploitation, and much more.
 - [Try Hack Me](https://tryhackme.com/) - Learn by following a structured paths and reinforce your skills in a real-world environment by completing guided, objective-based tasks and challenges.
+- [VibeHacking](https://github.com/lsszz2100/VibeHacking) - Learn AI-era security and play a browser terminal wargame with 4,375 challenges.
 - [Vulnmachines](https://www.vulnmachines.com/) - A platform where you can get a hands-on experience of various skills in different cybersecurity categories.
 - [W3Challs](https://w3challs.com/) - Security challenges to learn and practice hacking in cryptography, forensics, miscellaneous topics, pwning, reverse engineering, and web security.
 - [WebSploit Labs](https://websploit.org/) - Includes several intentionally vulnerable applications running in Docker containers on top of Kali Linux or Parrot Security OS.
